@@ -1,6 +1,6 @@
-# Swasthya Nearby Care
+# Sehat Saathi – Rural Healthcare Access
 
-Build a modern, user-friendly and fully responsive website called **"SwasthyaSetu – Connecting Rural Communities to Healthcare"**.
+Build a modern, user-friendly and fully responsive website called **"Sehat Saathi – Connecting Rural Communities to Healthcare"**.
 
 ### About the Project
 

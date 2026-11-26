@@ -1,7 +1,7 @@
 // English strings. Every key here must also exist in hi.ts (TypeScript enforces it).
 // To add a new language (e.g. Chhattisgarhi), copy hi.ts, translate, and register it in index.tsx.
 export const en = {
-  "app.name": "SwasthyaSetu",
+  "app.name": "Sehat Saathi",
   "app.tagline": "Connecting Rural Communities to Healthcare",
 
   "nav.home": "Home",
@@ -94,7 +94,7 @@ export const en = {
   "home.doctors.title": "Doctors you can book",
   "home.doctors.subtitle": "See timings and fees before you travel.",
   "home.doctors.seeAll": "See all doctors",
-  "home.how.title": "How SwasthyaSetu works",
+  "home.how.title": "How Sehat Saathi works",
   "home.how.s1.title": "Search",
   "home.how.s1.text": "Type your problem, a doctor's name or your village.",
   "home.how.s2.title": "Choose",
@@ -113,11 +113,11 @@ export const en = {
   "home.stats.doctors": "doctors",
   "home.stats.districts": "districts",
 
-  "footer.about": "SwasthyaSetu helps people in villages find the right hospital or doctor and book a visit easily.",
+  "footer.about": "Sehat Saathi helps people in villages find the right hospital or doctor and book a visit easily.",
   "footer.contact": "Contact us",
   "footer.links": "Important links",
   "footer.help": "Help",
-  "footer.disclaimer": "SwasthyaSetu helps you find healthcare. It does not give medical treatment or send ambulances. In an emergency, call 108 or 112.",
+  "footer.disclaimer": "Sehat Saathi helps you find healthcare. It does not give medical treatment or send ambulances. In an emergency, call 108 or 112.",
   "footer.made": "A college project for rural healthcare access.",
   "footer.helpdesk": "Helpdesk (demo)",
   "footer.address": "Raipur, Chhattisgarh",
@@ -279,7 +279,7 @@ export const en = {
   "err.NOT_RESCHEDULABLE": "Only upcoming appointments can be changed.",
   "err.SAME_SLOT": "Please choose a different time.",
   "err.NOT_CANCELLABLE": "This appointment cannot be cancelled.",
-  "err.VERIFICATION_REQUIRED": "This centre needs verification. Please contact the SwasthyaSetu team.",
+  "err.VERIFICATION_REQUIRED": "This centre needs verification. Please contact the Sehat Saathi team.",
   "err.INVALID_STATUS": "This appointment cannot be updated.",
 
   "auth.loginTitle": "Welcome back",
@@ -300,7 +300,7 @@ export const en = {
   "auth.locationPh": "e.g. Abhanpur, Raipur",
   "auth.loginBtn": "Log in",
   "auth.registerBtn": "Create account",
-  "auth.noAccount": "New to SwasthyaSetu?",
+  "auth.noAccount": "New to Sehat Saathi?",
   "auth.haveAccount": "Already registered?",
   "auth.invalid": "Mobile number or password is wrong.",
   "auth.exists": "This mobile number is already registered. Please log in.",
@@ -389,7 +389,7 @@ export const en = {
   "em.n104": "Health advice helpline",
   "em.n1098": "Child helpline",
   "em.n181": "Women helpline",
-  "em.disclaimer": "SwasthyaSetu does not send ambulances. These calls go directly to government emergency services.",
+  "em.disclaimer": "Sehat Saathi does not send ambulances. These calls go directly to government emergency services.",
   "em.nearby": "Nearest centres with emergency services",
   "em.nearbySub": "Call ahead if you can, so they can prepare.",
   "em.tips.title": "While you wait for help",
@@ -410,7 +410,7 @@ export const en = {
   "prov.title": "Provider dashboard",
   "prov.subtitle": "Manage your centre, doctors, timings and appointments.",
   "prov.setupTitle": "Connect your health centre",
-  "prov.setupText": "For this demo you can manage any sample health centre. Real hospitals are added only after the SwasthyaSetu team verifies their documents.",
+  "prov.setupText": "For this demo you can manage any sample health centre. Real hospitals are added only after the Sehat Saathi team verifies their documents.",
   "prov.manage": "Manage this centre (demo)",
   "prov.tabs.appointments": "Appointments",
   "prov.tabs.doctors": "Doctors & timings",
@@ -473,9 +473,9 @@ export const en = {
   "providers.f4": "Keep facilities and emergency numbers correct",
   "providers.cta": "Log in to provider dashboard",
   "providers.registerCta": "Create staff account",
-  "providers.verifyNote": "Real healthcare providers are marked “Verified” only after document checks by the SwasthyaSetu team. Sample centres are for demonstration.",
+  "providers.verifyNote": "Real healthcare providers are marked “Verified” only after document checks by the Sehat Saathi team. Sample centres are for demonstration.",
 
-  "about.title": "About SwasthyaSetu",
+  "about.title": "About Sehat Saathi",
   "faq.title": "Frequently asked questions",
 
   "search.title": "Search results",
